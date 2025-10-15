@@ -1,4 +1,12 @@
+<a href="https://discord.com/users/849979051393548318" target="_blank">
+  <p align="center">
+     <img src="https://lanyard.cnrad.dev/api/849979051393548318" align="middle" alt="Discord Presence">
+  </p>
+</a>
+
 <h2 align="left"></h2>
+
+
 
 ###
 
