@@ -8,9 +8,11 @@
 
 <br><br>
 
-<img src="https://visitor-badge.laobi.icu/badge?page_id=Cweamy.Cweamy&left_color=%23222&right_color=%23f778ba" />
+<div align="center">
 
+<img src="https://visitor-badge.laobi.icu/badge?page_id=Cweamy.Cweamy&left_color=%23222&right_color=%23f778ba" alt="Visitors" />
 
+</div>
 <a href="https://discord.com/users/849979051393548318">
   <img src="https://lanyard.cnrad.dev/api/849979051393548318?theme=dark&bg=0d1117&borderRadius=10px&idleMessage=Probably%20in%20Roblox%20Studio" alt="Discord Presence" />
 </a>
