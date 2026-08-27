@@ -5,7 +5,7 @@
 <br><br>
 
 <a href="https://discord.com/users/849979051393548318">
-  <img src="https://lanyard.cnrad.dev/api/849979051393548318?theme=dark&bg=0b0b0d&borderRadius=0px&idleMessage=%E3%81%9F%E3%81%A0%E3%80%81%E3%81%A4%E3%81%8F%E3%82%8B%E3%80%82" alt="Discord" />
+  <img src="assets/discord.png" alt="Discord — @cweamya" width="900">
 </a>
 
 <br><br>
